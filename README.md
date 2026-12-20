@@ -64,78 +64,78 @@ The global Mobile Backend as a Service (MBaaS) market is estimated at **$11.2 bi
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending).*
+*Sorted by GitHub_Stars (descending).*
 
-- **[Supabase (`supabase/supabase`)](https://github.com/supabase/supabase)** [![GitHub stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
+- **[Supabase (`supabase/supabase`)](https://github.com/supabase/supabase)** [![GitHub_Stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
   Apache-2.0 open-source Firebase alternative built on PostgreSQL with GoTrue Auth, PostgREST, Realtime WebSockets, S3-compatible Storage, and official Swift, Kotlin, Flutter, and React Native SDKs.
 
-- **[Strapi (`strapi/strapi`)](https://github.com/strapi/strapi)** [![GitHub stars](https://img.shields.io/github/stars/strapi/strapi?style=social&color=white)](https://github.com/strapi/strapi/stargazers)  
+- **[Strapi (`strapi/strapi`)](https://github.com/strapi/strapi)** [![GitHub_Stars](https://img.shields.io/github/stars/strapi/strapi?style=social&color=white)](https://github.com/strapi/strapi/stargazers)  
   Self-hosted headless CMS and API backend with JWT auth, media library, and REST/GraphQL endpoints for content-driven mobile apps.
 
-- **[PocketBase (`pocketbase/pocketbase`)](https://github.com/pocketbase/pocketbase)** [![GitHub stars](https://img.shields.io/github/stars/pocketbase/pocketbase?style=social&color=white)](https://github.com/pocketbase/pocketbase/stargazers)  
+- **[PocketBase (`pocketbase/pocketbase`)](https://github.com/pocketbase/pocketbase)** [![GitHub_Stars](https://img.shields.io/github/stars/pocketbase/pocketbase?style=social&color=white)](https://github.com/pocketbase/pocketbase/stargazers)  
   MIT-licensed open-source backend in a single Go binary featuring embedded SQLite (with WAL mode), real-time subscriptions, file storage, auth, and an admin dashboard.
 
-- **[Appwrite (`appwrite/appwrite`)](https://github.com/appwrite/appwrite)** [![GitHub stars](https://img.shields.io/github/stars/appwrite/appwrite?style=social&color=white)](https://github.com/appwrite/appwrite/stargazers)  
+- **[Appwrite (`appwrite/appwrite`)](https://github.com/appwrite/appwrite)** [![GitHub_Stars](https://img.shields.io/github/stars/appwrite/appwrite?style=social&color=white)](https://github.com/appwrite/appwrite/stargazers)  
   BSD-3-Clause self-hosted backend server packaged as Docker microservices providing 30+ login methods, databases, storage, messaging/push, and isolated serverless functions.
 
-- **[Novu (`novuhq/novu`)](https://github.com/novuhq/novu)** [![GitHub stars](https://img.shields.io/github/stars/novuhq/novu?style=social&color=white)](https://github.com/novuhq/novu/stargazers)  
+- **[Novu (`novuhq/novu`)](https://github.com/novuhq/novu)** [![GitHub_Stars](https://img.shields.io/github/stars/novuhq/novu?style=social&color=white)](https://github.com/novuhq/novu/stargazers)  
   Open-source notification infrastructure orchestrating mobile push (FCM, APNs, Expo), in-app notification feeds, SMS, and email from a unified API.
 
-- **[Directus (`directus/directus`)](https://github.com/directus/directus)** [![GitHub stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
+- **[Directus (`directus/directus`)](https://github.com/directus/directus)** [![GitHub_Stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
   Open-source composable data platform wrapping any SQL database with instant REST/GraphQL APIs, granular RBAC, auth, file assets, and webhooks for mobile apps.
 
-- **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   CNCF open-source Identity and Access Management (IAM) server delivering OAuth 2.0, OpenID Connect, social login, passkeys, and SSO for mobile applications.
 
-- **[ntfy (`binwiederhier/ntfy`)](https://github.com/binwiederhier/ntfy)** [![GitHub stars](https://img.shields.io/github/stars/binwiederhier/ntfy?style=social&color=white)](https://github.com/binwiederhier/ntfy/stargazers)  
+- **[ntfy (`binwiederhier/ntfy`)](https://github.com/binwiederhier/ntfy)** [![GitHub_Stars](https://img.shields.io/github/stars/binwiederhier/ntfy?style=social&color=white)](https://github.com/binwiederhier/ntfy/stargazers)  
   HTTP-based pub-sub push notification server with open-source Android and iOS clients enabling lightweight mobile push alerts without proprietary brokers.
 
-- **[Hasura GraphQL Engine (`hasura/graphql-engine`)](https://github.com/hasura/graphql-engine)** [![GitHub stars](https://img.shields.io/github/stars/hasura/graphql-engine?style=social&color=white)](https://github.com/hasura/graphql-engine/stargazers)  
+- **[Hasura GraphQL Engine (`hasura/graphql-engine`)](https://github.com/hasura/graphql-engine)** [![GitHub_Stars](https://img.shields.io/github/stars/hasura/graphql-engine?style=social&color=white)](https://github.com/hasura/graphql-engine/stargazers)  
   High-performance open-source engine generating instant, real-time GraphQL and REST APIs with fine-grained row/column permissions over PostgreSQL and SQL databases.
 
-- **[PostgREST (`PostgREST/postgrest`)](https://github.com/PostgREST/postgrest)** [![GitHub stars](https://img.shields.io/github/stars/PostgREST/postgrest?style=social&color=white)](https://github.com/PostgREST/postgrest/stargazers)  
+- **[PostgREST (`PostgREST/postgrest`)](https://github.com/PostgREST/postgrest)** [![GitHub_Stars](https://img.shields.io/github/stars/PostgREST/postgrest?style=social&color=white)](https://github.com/PostgREST/postgrest/stargazers)  
   Standalone open-source web server turning any PostgreSQL database directly into a fast, schema-driven RESTful API with JWT authentication.
 
-- **[Parse Server (`parse-community/parse-server`)](https://github.com/parse-community/parse-server)** [![GitHub stars](https://img.shields.io/github/stars/parse-community/parse-server?style=social&color=white)](https://github.com/parse-community/parse-server/stargazers)  
+- **[Parse Server (`parse-community/parse-server`)](https://github.com/parse-community/parse-server)** [![GitHub_Stars](https://img.shields.io/github/stars/parse-community/parse-server?style=social&color=white)](https://github.com/parse-community/parse-server/stargazers)  
   Battle-tested open-source Node.js/Express backend originally created at Facebook supporting MongoDB/PostgreSQL, LiveQueries, push adapters, and native mobile SDKs.
 
-- **[Gotify (`gotify/server`)](https://github.com/gotify/server)** [![GitHub stars](https://img.shields.io/github/stars/gotify/server?style=social&color=white)](https://github.com/gotify/server/stargazers)  
+- **[Gotify (`gotify/server`)](https://github.com/gotify/server)** [![GitHub_Stars](https://img.shields.io/github/stars/gotify/server?style=social&color=white)](https://github.com/gotify/server/stargazers)  
   Self-hosted open-source push notification server with WebSocket delivery, REST APIs, and an official open-source Android client.
 
-- **[SuperTokens (`supertokens/supertokens-core`)](https://github.com/supertokens/supertokens-core)** [![GitHub stars](https://img.shields.io/github/stars/supertokens/supertokens-core?style=social&color=white)](https://github.com/supertokens/supertokens-core/stargazers)  
+- **[SuperTokens (`supertokens/supertokens-core`)](https://github.com/supertokens/supertokens-core)** [![GitHub_Stars](https://img.shields.io/github/stars/supertokens/supertokens-core?style=social&color=white)](https://github.com/supertokens/supertokens-core/stargazers)  
   Open-source authentication solution supporting email/password, social login, passwordless, and session management for mobile and web apps.
 
-- **[FeathersJS (`feathersjs/feathers`)](https://github.com/feathersjs/feathers)** [![GitHub stars](https://img.shields.io/github/stars/feathersjs/feathers?style=social&color=white)](https://github.com/feathersjs/feathers/stargazers)  
+- **[FeathersJS (`feathersjs/feathers`)](https://github.com/feathersjs/feathers)** [![GitHub_Stars](https://img.shields.io/github/stars/feathersjs/feathers?style=social&color=white)](https://github.com/feathersjs/feathers/stargazers)  
   Lightweight Node.js/TypeScript microservice and real-time REST/WebSocket API framework for mobile clients.
 
-- **[Ory Kratos (`ory/kratos`)](https://github.com/ory/kratos)** [![GitHub stars](https://img.shields.io/github/stars/ory/kratos?style=social&color=white)](https://github.com/ory/kratos/stargazers)  
+- **[Ory Kratos (`ory/kratos`)](https://github.com/ory/kratos)** [![GitHub_Stars](https://img.shields.io/github/stars/ory/kratos?style=social&color=white)](https://github.com/ory/kratos/stargazers)  
   Cloud-native open-source headless identity and user management server engineered for native iOS, Android, and cross-platform mobile auth flows.
 
-- **[Nakama (`heroiclabs/nakama`)](https://github.com/heroiclabs/nakama)** [![GitHub stars](https://img.shields.io/github/stars/heroiclabs/nakama?style=social&color=white)](https://github.com/heroiclabs/nakama/stargazers)  
+- **[Nakama (`heroiclabs/nakama`)](https://github.com/heroiclabs/nakama)** [![GitHub_Stars](https://img.shields.io/github/stars/heroiclabs/nakama?style=social&color=white)](https://github.com/heroiclabs/nakama/stargazers)  
   Apache-2.0 distributed social and real-time backend server written in Go for mobile games and interactive apps with native Unity, Swift, Kotlin, and Godot SDKs.
 
-- **[InsForge (`InsForge/InsForge`)](https://github.com/InsForge/InsForge)** [![GitHub stars](https://img.shields.io/github/stars/InsForge/InsForge?style=social&color=white)](https://github.com/InsForge/InsForge/stargazers)  
+- **[InsForge (`InsForge/InsForge`)](https://github.com/InsForge/InsForge)** [![GitHub_Stars](https://img.shields.io/github/stars/InsForge/InsForge?style=social&color=white)](https://github.com/InsForge/InsForge/stargazers)  
   Open-source agent-native backend-as-a-service built on PostgreSQL exposing auth, database, storage, and edge functions via REST APIs and MCP for AI-assisted app development.
 
-- **[Convex Open-Source Backend (`get-convex/convex-backend`)](https://github.com/get-convex/convex-backend)** [![GitHub stars](https://img.shields.io/github/stars/get-convex/convex-backend?style=social&color=white)](https://github.com/get-convex/convex-backend/stargazers)  
+- **[Convex Open-Source Backend (`get-convex/convex-backend`)](https://github.com/get-convex/convex-backend)** [![GitHub_Stars](https://img.shields.io/github/stars/get-convex/convex-backend?style=social&color=white)](https://github.com/get-convex/convex-backend/stargazers)  
   Self-hostable reactive TypeScript backend with end-to-end type safety and real-time sync.
 
-- **[ElectricSQL (`electric-sql/electric`)](https://github.com/electric-sql/electric)** [![GitHub stars](https://img.shields.io/github/stars/electric-sql/electric?style=social&color=white)](https://github.com/electric-sql/electric/stargazers)  
+- **[ElectricSQL (`electric-sql/electric`)](https://github.com/electric-sql/electric)** [![GitHub_Stars](https://img.shields.io/github/stars/electric-sql/electric?style=social&color=white)](https://github.com/electric-sql/electric/stargazers)  
   Postgres sync engine enabling local-first, offline-capable mobile apps with reactive SQLite/client-side state synchronization.
 
-- **[Nhost (`nhost/nhost`)](https://github.com/nhost/nhost)** [![GitHub stars](https://img.shields.io/github/stars/nhost/nhost?style=social&color=white)](https://github.com/nhost/nhost/stargazers)  
+- **[Nhost (`nhost/nhost`)](https://github.com/nhost/nhost)** [![GitHub_Stars](https://img.shields.io/github/stars/nhost/nhost?style=social&color=white)](https://github.com/nhost/nhost/stargazers)  
   Open-source GraphQL-first Firebase alternative combining PostgreSQL, Hasura GraphQL Engine, Auth, Storage, and Serverless Functions with TypeScript/React Native/Flutter SDKs.
 
-- **[Gorush (`appleboy/gorush`)](https://github.com/appleboy/gorush)** [![GitHub stars](https://img.shields.io/github/stars/appleboy/gorush?style=social&color=white)](https://github.com/appleboy/gorush/stargazers)  
+- **[Gorush (`appleboy/gorush`)](https://github.com/appleboy/gorush)** [![GitHub_Stars](https://img.shields.io/github/stars/appleboy/gorush?style=social&color=white)](https://github.com/appleboy/gorush/stargazers)  
   High-concurrency Go push notification micro-server supporting APNs (iOS) and FCM (Android).
 
-- **[TrailBase (`trailbaseio/trailbase`)](https://github.com/trailbaseio/trailbase)** [![GitHub stars](https://img.shields.io/github/stars/trailbaseio/trailbase?style=social&color=white)](https://github.com/trailbaseio/trailbase/stargazers)  
+- **[TrailBase (`trailbaseio/trailbase`)](https://github.com/trailbaseio/trailbase)** [![GitHub_Stars](https://img.shields.io/github/stars/trailbaseio/trailbase?style=social&color=white)](https://github.com/trailbaseio/trailbase/stargazers)  
   Blazingly fast, single-executable open-source application server written in Rust + SQLite + V8 delivering sub-millisecond REST APIs, auth, realtime, and admin UI.
 
-- **[Kuzzle (`kuzzleio/kuzzle`)](https://github.com/kuzzleio/kuzzle)** [![GitHub stars](https://img.shields.io/github/stars/kuzzleio/kuzzle?style=social&color=white)](https://github.com/kuzzleio/kuzzle/stargazers)  
+- **[Kuzzle (`kuzzleio/kuzzle`)](https://github.com/kuzzleio/kuzzle)** [![GitHub_Stars](https://img.shields.io/github/stars/kuzzleio/kuzzle?style=social&color=white)](https://github.com/kuzzleio/kuzzle/stargazers)  
   Open-source, real-time backend platform offering multi-protocol APIs (REST, WebSocket, MQTT), geofencing, pub/sub, and mobile SDKs.
 
-- **[AirNotifier (`airnotifier/airnotifier`)](https://github.com/airnotifier/airnotifier)** [![GitHub stars](https://img.shields.io/github/stars/airnotifier/airnotifier?style=social&color=white)](https://github.com/airnotifier/airnotifier/stargazers)  
+- **[AirNotifier (`airnotifier/airnotifier`)](https://github.com/airnotifier/airnotifier)** [![GitHub_Stars](https://img.shields.io/github/stars/airnotifier/airnotifier?style=social&color=white)](https://github.com/airnotifier/airnotifier/stargazers)  
   Open-source Python push notification server routing messages to Apple Push Notification service (APNs) and Firebase Cloud Messaging (FCM).
 
 **💡 Frameworks for building custom systems**: Combine **Supabase** or **Appwrite** (or **PocketBase** for single-node apps) with **Keycloak / Ory Kratos / SuperTokens** (for enterprise IAM), **Novu / Gorush** (for APNs/FCM push notifications), and **ElectricSQL** (for offline SQLite sync) for a complete, zero-lock-in MBaaS stack.
